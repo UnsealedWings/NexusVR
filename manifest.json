@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -947,7 +947,7 @@
     },
     {
       "path": "config/paxi/resourcepack_load_order.json",
-      "sha1": "1c1186de068510c3689a568544daa9815ec52f07"
+      "sha1": "8b9bdcb3896e4fb18cf29017a68e4bbd532b1529"
     },
     {
       "path": "config/paxi/resourcepacks/BetterVanillaBuildingRemakeBeta5.zip",
@@ -988,10 +988,6 @@
     {
       "path": "config/paxi/resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
-    },
-    {
-      "path": "config/paxi/resourcepacks/Optimized Bushy Leaves.zip",
-      "sha1": "5595b4f3d1b4376f9fcd2530305dc772adc5fc81"
     },
     {
       "path": "config/placebo.cfg",
@@ -1768,10 +1764,6 @@
     {
       "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
-    },
-    {
-      "path": "resourcepacks/Optimized Bushy Leaves.zip",
-      "sha1": "5595b4f3d1b4376f9fcd2530305dc772adc5fc81"
     },
     {
       "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
