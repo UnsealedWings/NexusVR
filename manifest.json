@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1444,6 +1444,10 @@
     {
       "path": "mods/firstperson-neoforge-2.7.3-mc1.21.1.jar",
       "sha1": "6e0be1de6a5aab6cda8496984376a0114cf5a840"
+    },
+    {
+      "path": "mods/flan-1.21.1-1.12.9-neoforge.jar",
+      "sha1": "e19ab3f643f98ec639c687e898e9a474a4ead70f"
     },
     {
       "path": "mods/ftb-library-neoforge-2101.1.40.jar",
