@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1282,10 +1282,6 @@
       "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13"
     },
     {
-      "path": "mods/RyoamicLights-neoforge-0.2.11+mc1.21.1.jar",
-      "sha1": "3f3e1b737d0f5b3388475f7cef8157a43f972e9c"
-    },
-    {
       "path": "mods/Saros-Player-Ragdoll-NeoForge-1.21.1-2.0.5.jar",
       "sha1": "40bf0c787f7e4d020c660566ffe3e7a1d3d68f48"
     },
@@ -1580,6 +1576,10 @@
     {
       "path": "mods/kotlinforforge-5.13.0-all.jar",
       "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237"
+    },
+    {
+      "path": "mods/lambdynamiclights-3.1.4-neo-0+1.21.1.jar",
+      "sha1": "1685ff10d75439cc2cc82a8c7885d05af263f51e"
     },
     {
       "path": "mods/lamblanterns-1.2.0.jar",
