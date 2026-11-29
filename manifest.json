@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -946,6 +946,10 @@
       "sha1": "6aff9afed05022c305c8ef2a81a7bb8208144068"
     },
     {
+      "path": "config/paxi/resourcepack_load_order.json",
+      "sha1": "1c1186de068510c3689a568544daa9815ec52f07"
+    },
+    {
       "path": "config/paxi/resourcepacks/BetterVanillaBuildingRemakeBeta5.zip",
       "sha1": "ac8b0cd53f55d2bbc95dd24cfe876e6bfe3feb5d"
     },
@@ -1430,10 +1434,6 @@
       "sha1": "e0ba85038480d50a3816d5920014bfcccdbe7329"
     },
     {
-      "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
-      "sha1": "0aecd2d043ac25299254623fafdd9129ab2ba9c2"
-    },
-    {
       "path": "mods/cratedelight-26.07.01-1.21-neoforge.jar",
       "sha1": "23522b85b799a781ac9b3a60aa7dafd65bd3bc23"
     },
@@ -1512,6 +1512,10 @@
     {
       "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
       "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306"
+    },
+    {
+      "path": "mods/fusion-1.3.16-neoforge-mc1.21.1.jar",
+      "sha1": "c3cd7c2718583aa5a12e8502c6b92e050bad0c19"
     },
     {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
