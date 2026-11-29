@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1296,6 +1296,10 @@
     {
       "path": "mods/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar",
       "sha1": "96d958fbd14713a3e50905b64d59d9fe31a26c63"
+    },
+    {
+      "path": "mods/SimplyBows-neoforge-0.1.4-1.21.1.jar",
+      "sha1": "297383feba3332d0255028af86d12f0f96239a1a"
     },
     {
       "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
