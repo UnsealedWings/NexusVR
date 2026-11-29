@@ -1,5 +1,5 @@
 {
-  "version": "1.1.8",
+  "version": "1.2.0",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1688,6 +1688,10 @@
     {
       "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
       "sha1": "760cfbbd52783213567d4d7b167caafd1654854b"
+    },
+    {
+      "path": "mods/taczvr-bridge-1.0.0.jar",
+      "sha1": "c836ad15aeaa78a4e89caaa0fbbd6f02c04e4ba2"
     },
     {
       "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
