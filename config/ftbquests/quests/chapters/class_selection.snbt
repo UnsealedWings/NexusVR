@@ -1,0 +1,68 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "class_selection"
+	group: "0000000000000001"
+	icon: {
+		id: "minecraft:emerald"
+	}
+	id: "0000000000000002"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0000000000000004"
+			x: 0.0d
+			y: -2.0d
+			icon: { id: "minecraft:bread" }
+			shape: "square"
+			tasks: [{ id: "0000000000000065", type: "checkmark" }]
+			rewards: [{ id: "0000000000000066", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 8 }]
+		},
+		{
+			id: "0000000000000005"
+			x: -2.5d
+			y: 0.0d
+			optional: true
+			icon: { id: "minecraft:iron_sword" }
+			tasks: [{ id: "0000000000000067", type: "checkmark" }]
+			rewards: [{ id: "0000000000000068", type: "item", item: { id: "minecraft:iron_sword", count: 1 }, count: 1 }, { id: "0000000000000069", type: "item", item: { id: "minecraft:shield", count: 1 }, count: 1 }, { id: "000000000000006A", type: "item", item: { id: "minecraft:iron_helmet", count: 1 }, count: 1 }, { id: "000000000000006B", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 }, count: 1 }, { id: "000000000000006C", type: "item", item: { id: "minecraft:iron_leggings", count: 1 }, count: 1 }, { id: "000000000000006D", type: "item", item: { id: "minecraft:iron_boots", count: 1 }, count: 1 }, { id: "000000000000006E", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 16 }]
+		},
+		{
+			id: "0000000000000006"
+			x: -1.5d
+			y: 0.0d
+			optional: true
+			icon: { id: "minecraft:bow" }
+			tasks: [{ id: "000000000000006F", type: "checkmark" }]
+			rewards: [{ id: "0000000000000070", type: "item", item: { id: "minecraft:bow", count: 1 }, count: 1 }, { id: "0000000000000071", type: "item", item: { id: "minecraft:arrow", count: 1 }, count: 64 }, { id: "0000000000000072", type: "item", item: { id: "minecraft:leather_chestplate", count: 1 }, count: 1 }, { id: "0000000000000073", type: "item", item: { id: "minecraft:leather_leggings", count: 1 }, count: 1 }, { id: "0000000000000074", type: "item", item: { id: "minecraft:leather_boots", count: 1 }, count: 1 }, { id: "0000000000000075", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 16 }]
+		},
+		{
+			id: "0000000000000007"
+			x: -0.5d
+			y: 0.0d
+			optional: true
+			icon: { id: "minecraft:experience_bottle" }
+			tasks: [{ id: "0000000000000076", type: "checkmark" }]
+			rewards: [{ id: "0000000000000077", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 3 }, { id: "0000000000000078", type: "item", item: { id: "minecraft:experience_bottle", count: 1 }, count: 8 }, { id: "0000000000000079", type: "item", item: { id: "minecraft:book", count: 1 }, count: 1 }, { id: "000000000000007A", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 8 }, { id: "000000000000007B", type: "xp", xp: 200 }]
+		},
+		{
+			id: "0000000000000008"
+			x: 0.5d
+			y: 0.0d
+			optional: true
+			icon: { id: "minecraft:iron_axe" }
+			tasks: [{ id: "000000000000007C", type: "checkmark" }]
+			rewards: [{ id: "000000000000007D", type: "item", item: { id: "minecraft:iron_axe", count: 1 }, count: 1 }, { id: "000000000000007E", type: "item", item: { id: "minecraft:iron_chestplate", count: 1 }, count: 1 }, { id: "000000000000007F", type: "item", item: { id: "minecraft:iron_leggings", count: 1 }, count: 1 }, { id: "0000000000000080", type: "item", item: { id: "minecraft:iron_boots", count: 1 }, count: 1 }, { id: "0000000000000081", type: "item", item: { id: "minecraft:golden_apple", count: 1 }, count: 2 }, { id: "0000000000000082", type: "item", item: { id: "minecraft:cooked_beef", count: 1 }, count: 20 }]
+		},
+		{
+			id: "0000000000000009"
+			x: 1.5d
+			y: 0.0d
+			optional: true
+			icon: { id: "minecraft:compass" }
+			tasks: [{ id: "0000000000000083", type: "checkmark" }]
+			rewards: [{ id: "0000000000000084", type: "item", item: { id: "minecraft:iron_pickaxe", count: 1 }, count: 1 }, { id: "0000000000000085", type: "item", item: { id: "minecraft:torch", count: 1 }, count: 32 }, { id: "0000000000000086", type: "item", item: { id: "minecraft:bread", count: 1 }, count: 16 }, { id: "0000000000000087", type: "item", item: { id: "minecraft:oak_boat", count: 1 }, count: 1 }, { id: "0000000000000088", type: "item", item: { id: "minecraft:compass", count: 1 }, count: 1 }]
+		}
+	]
+}

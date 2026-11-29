@@ -1,0 +1,12 @@
+{
+	quest.000000000000000A.title: "Timber!"
+	quest.000000000000000A.quest_desc: ["Punch a tree and collect 5 oak logs."]
+	quest.000000000000000B.title: "Craft a Crafting Table"
+	quest.000000000000000B.quest_desc: ["Turn logs into planks and craft a crafting table."]
+	quest.000000000000000C.title: "Getting Stoned"
+	quest.000000000000000C.quest_desc: ["Mine 3 cobblestone."]
+	quest.000000000000000D.title: "Mining Time"
+	quest.000000000000000D.quest_desc: ["Craft a wooden pickaxe."]
+	quest.000000000000000E.title: "A Place to Call Home"
+	quest.000000000000000E.quest_desc: ["Gather 16 planks for a starter shelter."]
+}

@@ -1,0 +1,1669 @@
+{
+  "version": "1.1.0",
+  "files": [
+    {
+      "path": "config/Adorn.json5",
+      "sha1": "db58a7effffe6dfec5bbb0cdd26e8eb233ed50c4"
+    },
+    {
+      "path": "config/accessories.json5",
+      "sha1": "39a7abe94bf2defec9d767b1d334c7ad0a1f8407"
+    },
+    {
+      "path": "config/ad_astra.jsonc",
+      "sha1": "1876297e5c3bf636d932d8619976ddea3da7a95e"
+    },
+    {
+      "path": "config/aether-common.toml",
+      "sha1": "f8d4511c82fcbb718928ad4066b61a24ee7fe718"
+    },
+    {
+      "path": "config/aether-server.toml",
+      "sha1": "0819fe0d5d74fc19e8f7b0e27d4f8421fc2d14c7"
+    },
+    {
+      "path": "config/aether-startup.toml",
+      "sha1": "4a02328ed24ee0b4c0b2f1069264508d92eef584"
+    },
+    {
+      "path": "config/aether/sun_altar_whitelist.json",
+      "sha1": "97d170e1550eee4afc0af065b78cda302a97674c"
+    },
+    {
+      "path": "config/alexsmobs-common.toml",
+      "sha1": "917b1aa96ddda6858a681ac79544e370cddc7de0"
+    },
+    {
+      "path": "config/alexsmobs/alligator_snapping_turtle_spawns.json",
+      "sha1": "dfd0c683e29fa92bccbf7c39805e1213c268300d"
+    },
+    {
+      "path": "config/alexsmobs/anaconda_spawns.json",
+      "sha1": "717d907d7c554fc01c6a3304e90336fd5904e51e"
+    },
+    {
+      "path": "config/alexsmobs/anteater_spawns.json",
+      "sha1": "983d5b8a09faf49e73d82af7e3fb0d6d8a28ec4d"
+    },
+    {
+      "path": "config/alexsmobs/bald_eagle_spawns.json",
+      "sha1": "24a04efbc87e0488fd296c2d7c8802cf8ef8291a"
+    },
+    {
+      "path": "config/alexsmobs/banana_slug_spawns.json",
+      "sha1": "9a666c04b268d50ca141e280895be10b4f05c594"
+    },
+    {
+      "path": "config/alexsmobs/bison_spawns.json",
+      "sha1": "7e4772d2aeaa0b83f807f66c72f008d4284febd8"
+    },
+    {
+      "path": "config/alexsmobs/blobfish_spawns.json",
+      "sha1": "f39ce83ec705fea5b1e181947ea3d690961a3556"
+    },
+    {
+      "path": "config/alexsmobs/blue_jay_spawns.json",
+      "sha1": "4a704c533746078e7338f88c29f181166a092606"
+    },
+    {
+      "path": "config/alexsmobs/bone_serpent_spawns.json",
+      "sha1": "2ccceb16e3d58dacd7b9da70abcf18d578f7db32"
+    },
+    {
+      "path": "config/alexsmobs/bunfungus_spawns.json",
+      "sha1": "f5ea95611f2beb3d2d5b79d5d00de44b8c4de012"
+    },
+    {
+      "path": "config/alexsmobs/cachalot_whale_beached_spawns.json",
+      "sha1": "c428aeede9825f740c73a8e600785aa8b2c2d009"
+    },
+    {
+      "path": "config/alexsmobs/cachalot_whale_spawns.json",
+      "sha1": "6c5965ab0b548e11bf229d6531bec6252eaff443"
+    },
+    {
+      "path": "config/alexsmobs/caiman_spawns.json",
+      "sha1": "2dc9908d8f42e786d38bbdaba6a4ea5249dfb13e"
+    },
+    {
+      "path": "config/alexsmobs/capuchin_monkey_spawns.json",
+      "sha1": "aba297cc13e94b9bc3111e2918d0dcb4a9495cca"
+    },
+    {
+      "path": "config/alexsmobs/catfish_spawns.json",
+      "sha1": "bdaa6f7ffb98628dcd9ef6c239608ec3f3a08121"
+    },
+    {
+      "path": "config/alexsmobs/cave_centipede_spawns.json",
+      "sha1": "03d4fc8de51b1c140015dfa72cc73eaf691431b4"
+    },
+    {
+      "path": "config/alexsmobs/cockroach_spawns.json",
+      "sha1": "1c8f8f17ac7ce4fc12fab461ec3c50d272d93d75"
+    },
+    {
+      "path": "config/alexsmobs/comb_jelly_spawns.json",
+      "sha1": "ced1e6a35f9debfda11e579fdd8d45a340c05630"
+    },
+    {
+      "path": "config/alexsmobs/cosmaw_spawns.json",
+      "sha1": "59349c0f99f2b4f452326602e27ca30a56094c22"
+    },
+    {
+      "path": "config/alexsmobs/cosmic_cod_spawns.json",
+      "sha1": "6d2ab311e1f341a4874c15ae97e420562b035c3a"
+    },
+    {
+      "path": "config/alexsmobs/crimson_mosquito_spawns.json",
+      "sha1": "b8c64f6dd736667fb2b5461ee25b970438264770"
+    },
+    {
+      "path": "config/alexsmobs/crocodile_spawns.json",
+      "sha1": "345de0c6d056d843e4cef87763c88ab32e150002"
+    },
+    {
+      "path": "config/alexsmobs/crow_spawns.json",
+      "sha1": "767bafd15d5a771550dc636b905a15159386757d"
+    },
+    {
+      "path": "config/alexsmobs/devils_hole_pupfish_spawns.json",
+      "sha1": "72c87498fe92bbaedac0dd8f17fe45cd39f10175"
+    },
+    {
+      "path": "config/alexsmobs/dropbear_spawns.json",
+      "sha1": "05edeefbc1e89291d0af5a8b6ad4e07abcfb4dc0"
+    },
+    {
+      "path": "config/alexsmobs/elephant_spawns.json",
+      "sha1": "174b8af7c5357d42f6c3d7cf46000abf001026c9"
+    },
+    {
+      "path": "config/alexsmobs/emu_spawns.json",
+      "sha1": "1350a531f941af07b0c590c6b03eed79569df58b"
+    },
+    {
+      "path": "config/alexsmobs/endergrade_spawns.json",
+      "sha1": "876c128ed4fc894d61aab0eb2c735e64fa6dc417"
+    },
+    {
+      "path": "config/alexsmobs/enderiophage_spawns.json",
+      "sha1": "b343e2bd88950cc0f5db7041b1a7708ffb51c5fb"
+    },
+    {
+      "path": "config/alexsmobs/farseer.json",
+      "sha1": "c81f27b1f74d150d8762e2162eb9ea8312a2d00f"
+    },
+    {
+      "path": "config/alexsmobs/flutter_spawns.json",
+      "sha1": "c7d78e61a3ded23ae0af88640b4f6e3788d91462"
+    },
+    {
+      "path": "config/alexsmobs/fly_spawns.json",
+      "sha1": "72c87498fe92bbaedac0dd8f17fe45cd39f10175"
+    },
+    {
+      "path": "config/alexsmobs/flying_fish_spawns.json",
+      "sha1": "16a366bbd5d415751babc14c7a3e72fdc843b390"
+    },
+    {
+      "path": "config/alexsmobs/frilled_shark_spawns.json",
+      "sha1": "f39ce83ec705fea5b1e181947ea3d690961a3556"
+    },
+    {
+      "path": "config/alexsmobs/froststalker_spawns.json",
+      "sha1": "707c1d78e16032957b1b047a3559006883a66aa6"
+    },
+    {
+      "path": "config/alexsmobs/gazelle_spawns.json",
+      "sha1": "f7ef705fb7988c423de961ecf5b6b50207e7508c"
+    },
+    {
+      "path": "config/alexsmobs/gelada_monkey_spawns.json",
+      "sha1": "b25167bae6afe207181eb2e6a576afddb057927f"
+    },
+    {
+      "path": "config/alexsmobs/giant_squid_spawns.json",
+      "sha1": "f39ce83ec705fea5b1e181947ea3d690961a3556"
+    },
+    {
+      "path": "config/alexsmobs/gorilla_spawns.json",
+      "sha1": "dbdc0203d5147edd4d7b9483b05778b381839ee2"
+    },
+    {
+      "path": "config/alexsmobs/grizzly_bear_spawns.json",
+      "sha1": "4a704c533746078e7338f88c29f181166a092606"
+    },
+    {
+      "path": "config/alexsmobs/guster_spawns.json",
+      "sha1": "af87c402b13c9299b4ad58a474c1a35732ee8ce5"
+    },
+    {
+      "path": "config/alexsmobs/hammerhead_shark_spawns.json",
+      "sha1": "025e3e72b36872c76c171726ca843ac93d0adb4d"
+    },
+    {
+      "path": "config/alexsmobs/hummingbird_spawns.json",
+      "sha1": "87a5239ac83733283bda909fd7247cc8bdb7f68a"
+    },
+    {
+      "path": "config/alexsmobs/jerboa_spawns.json",
+      "sha1": "ce615f2a96a48c4ff3cf314fe081b2a3d2d134e9"
+    },
+    {
+      "path": "config/alexsmobs/kangaroo_spawns.json",
+      "sha1": "1350a531f941af07b0c590c6b03eed79569df58b"
+    },
+    {
+      "path": "config/alexsmobs/komodo_dragon_spawns.json",
+      "sha1": "c05f2d389d47af9f28435aac9cceea472981cc8f"
+    },
+    {
+      "path": "config/alexsmobs/laviathan_spawns.json",
+      "sha1": "b35947925d599eb04ee7075af6810dbe7b515052"
+    },
+    {
+      "path": "config/alexsmobs/leafcutter_anthill_spawns.json",
+      "sha1": "983d5b8a09faf49e73d82af7e3fb0d6d8a28ec4d"
+    },
+    {
+      "path": "config/alexsmobs/lobster_spawns.json",
+      "sha1": "bfa5934e707e1a5fac743d40eede8a78dae13ff1"
+    },
+    {
+      "path": "config/alexsmobs/maned_wolf_spawns.json",
+      "sha1": "e7262e3a8d7dea88c22540ac36efd9b82524384e"
+    },
+    {
+      "path": "config/alexsmobs/mantis_shrimp_spawns.json",
+      "sha1": "98434e630959b7774f9bc57706400b1e649a2c7d"
+    },
+    {
+      "path": "config/alexsmobs/mimic_octopus_spawns.json",
+      "sha1": "f3b30be220c7084580f2d5ea927741a4d6189ba4"
+    },
+    {
+      "path": "config/alexsmobs/mimicube_spawns.json",
+      "sha1": "c114b5771028f6538d6d2f4a04d4ad2aec9f3235"
+    },
+    {
+      "path": "config/alexsmobs/moose_spawns.json",
+      "sha1": "4a87a49a734e854cb336722c5128fd56b1b57a66"
+    },
+    {
+      "path": "config/alexsmobs/mudskipper_spawns.json",
+      "sha1": "2dc9908d8f42e786d38bbdaba6a4ea5249dfb13e"
+    },
+    {
+      "path": "config/alexsmobs/mungus_spawns.json",
+      "sha1": "f5ea95611f2beb3d2d5b79d5d00de44b8c4de012"
+    },
+    {
+      "path": "config/alexsmobs/murmur.json",
+      "sha1": "03d4fc8de51b1c140015dfa72cc73eaf691431b4"
+    },
+    {
+      "path": "config/alexsmobs/orca_spawns.json",
+      "sha1": "70354eb97a9810ea9e5cd660808ae6c5305b6602"
+    },
+    {
+      "path": "config/alexsmobs/platypus_spawns.json",
+      "sha1": "ced22dadf032554f60740f6b90dc32451228fa41"
+    },
+    {
+      "path": "config/alexsmobs/potoo_spawns.json",
+      "sha1": "426052ea6d093fe878779db6e1951a8accec897f"
+    },
+    {
+      "path": "config/alexsmobs/raccoon_spawns.json",
+      "sha1": "5a28b17087fd1a17486449ea947a719ca93fe15c"
+    },
+    {
+      "path": "config/alexsmobs/rain_frog_spawns.json",
+      "sha1": "ce615f2a96a48c4ff3cf314fe081b2a3d2d134e9"
+    },
+    {
+      "path": "config/alexsmobs/rattlesnake_spawns.json",
+      "sha1": "39cc6d1c41ce840ae5713aa157b8470b99a7d0ba"
+    },
+    {
+      "path": "config/alexsmobs/rhinoceros_spawns.json",
+      "sha1": "f7ef705fb7988c423de961ecf5b6b50207e7508c"
+    },
+    {
+      "path": "config/alexsmobs/roadrunner_spawns.json",
+      "sha1": "39cc6d1c41ce840ae5713aa157b8470b99a7d0ba"
+    },
+    {
+      "path": "config/alexsmobs/rocky_roller_spawns.json",
+      "sha1": "38742f57f8078b5de937f7327a941d02bcc3847a"
+    },
+    {
+      "path": "config/alexsmobs/seagull_spawns.json",
+      "sha1": "c4e332410fcd6b13ec92c7a15f142e5155cb5274"
+    },
+    {
+      "path": "config/alexsmobs/seal_spawns.json",
+      "sha1": "04d6acac10e3aa46201e53aaa68cf1b6d017f896"
+    },
+    {
+      "path": "config/alexsmobs/shoebill_spawns.json",
+      "sha1": "59c30ef0c13369f88e07a57bcc1af881599a3f0e"
+    },
+    {
+      "path": "config/alexsmobs/skelewag_spawns.json",
+      "sha1": "760eb34189fba290b9a9f8c33752132bfd738ba8"
+    },
+    {
+      "path": "config/alexsmobs/skreecher.json",
+      "sha1": "025359d8c4ad85ab3c3377dd0d859299acbbeb68"
+    },
+    {
+      "path": "config/alexsmobs/skunk_spawns.json",
+      "sha1": "af70d75e685e00e5a2f054d9b2c8d2eebf155d00"
+    },
+    {
+      "path": "config/alexsmobs/snow_leopard_spawns.json",
+      "sha1": "0369836c949ef4984e94c0b43930da64c3b87a52"
+    },
+    {
+      "path": "config/alexsmobs/soul_vulture_spawns.json",
+      "sha1": "757cae5b065600b9988e9bf7d2ba5bef54064f5e"
+    },
+    {
+      "path": "config/alexsmobs/spectre_spawns.json",
+      "sha1": "876c128ed4fc894d61aab0eb2c735e64fa6dc417"
+    },
+    {
+      "path": "config/alexsmobs/straddler_spawns.json",
+      "sha1": "028e234a693e259d036754f10ad944201cbe9e92"
+    },
+    {
+      "path": "config/alexsmobs/stradpole_spawns.json",
+      "sha1": "028e234a693e259d036754f10ad944201cbe9e92"
+    },
+    {
+      "path": "config/alexsmobs/sugar_glider_spawns.json",
+      "sha1": "62d2952af8a99284a2072613584475532fa3976d"
+    },
+    {
+      "path": "config/alexsmobs/sunbird_spawns.json",
+      "sha1": "d00d854a7a859be448d448854a489fb4bf5b3754"
+    },
+    {
+      "path": "config/alexsmobs/tarantula_hawk_spawns.json",
+      "sha1": "ce615f2a96a48c4ff3cf314fe081b2a3d2d134e9"
+    },
+    {
+      "path": "config/alexsmobs/tasmanian_devil_spawns.json",
+      "sha1": "23bc2cb9dc01cf15886c1f41286b0c2a2812c50a"
+    },
+    {
+      "path": "config/alexsmobs/terrapin_spawns.json",
+      "sha1": "ced22dadf032554f60740f6b90dc32451228fa41"
+    },
+    {
+      "path": "config/alexsmobs/tiger_spawns.json",
+      "sha1": "50c690955ef10c27602d6cc9a146721998408c20"
+    },
+    {
+      "path": "config/alexsmobs/toucan_spawns.json",
+      "sha1": "983d5b8a09faf49e73d82af7e3fb0d6d8a28ec4d"
+    },
+    {
+      "path": "config/alexsmobs/triops_spawns.json",
+      "sha1": "ce615f2a96a48c4ff3cf314fe081b2a3d2d134e9"
+    },
+    {
+      "path": "config/alexsmobs/tusklin_spawns.json",
+      "sha1": "a8b647f13fac15e0ed54a56a2210825a518d2b93"
+    },
+    {
+      "path": "config/alexsmobs/underminer.json",
+      "sha1": "1c8f8f17ac7ce4fc12fab461ec3c50d272d93d75"
+    },
+    {
+      "path": "config/alexsmobs/void_worm_spawns.json",
+      "sha1": "1ae814f47278ae5e83f93b711cb1b22df42fa5c4"
+    },
+    {
+      "path": "config/alexsmobs/warped_mosco_spawns.json",
+      "sha1": "1ae814f47278ae5e83f93b711cb1b22df42fa5c4"
+    },
+    {
+      "path": "config/alexsmobs/warped_toad_spawns.json",
+      "sha1": "5cd292af241f4ee8699dc810bccdcfe29135fcc9"
+    },
+    {
+      "path": "config/apotheosis/apotheosis.cfg",
+      "sha1": "989e7d55be3ec37ce802e54d04b4c56a000c5c2f"
+    },
+    {
+      "path": "config/apotheosis/apothic_attributes.cfg",
+      "sha1": "a3f6f93f2e18025b9273b8bcb7d901f92c1bed4e"
+    },
+    {
+      "path": "config/apotheosis/apothic_enchanting.cfg",
+      "sha1": "511b08ab432a831951c654e08c2fb4746196d858"
+    },
+    {
+      "path": "config/apotheosis/enchantments.cfg",
+      "sha1": "ead4411e5ad70b413113d4e38242d1e14dae4945"
+    },
+    {
+      "path": "config/apotheosis/name_generation.cfg",
+      "sha1": "2f73afd396e19db1d7a67c0d55e3eed46ae00934"
+    },
+    {
+      "path": "config/apothic_spawners.cfg",
+      "sha1": "5140892f31892d4d90f1704dfcd6a94ce5a33719"
+    },
+    {
+      "path": "config/betterdeserttemples-neoforge-1_21.toml",
+      "sha1": "19403763939d1550752fbfd944a67b71771fa3f5"
+    },
+    {
+      "path": "config/betterdeserttemples/README.txt",
+      "sha1": "7d685fa191148b59f2d9dd19f06ce0f4d6dee2f3"
+    },
+    {
+      "path": "config/betterdeserttemples/neoforge-1_21/README.txt",
+      "sha1": "80a9d927f4978590ec21d5ae2e2a8e68b16f3277"
+    },
+    {
+      "path": "config/betterdeserttemples/neoforge-1_21/armorstands.json",
+      "sha1": "751f8eb1824e64ed0d34de248878183dfe08602e"
+    },
+    {
+      "path": "config/betterdeserttemples/neoforge-1_21/itemframes.json",
+      "sha1": "ab3bb81766bca4b4319e8b6dcdb1a999b8b67600"
+    },
+    {
+      "path": "config/betterdungeons-neoforge-1_21.toml",
+      "sha1": "188a675e11bc7ebe44ba3b495b502b4e966c9bda"
+    },
+    {
+      "path": "config/betterendisland-neoforge-1_21.toml",
+      "sha1": "79be491edca159ceadf0b0cfbe904a10533e2dea"
+    },
+    {
+      "path": "config/betterfortresses-neoforge-1_21.toml",
+      "sha1": "629ed14a081edd760decfc14373fc5d40cbcf532"
+    },
+    {
+      "path": "config/betterfortresses/README.txt",
+      "sha1": "898e0d430a5395007d520caa4dd1d47c611de703"
+    },
+    {
+      "path": "config/betterfortresses/neoforge-1_21/README.txt",
+      "sha1": "abaeda3856b09c5dd80e1b5ada9aaf171d038995"
+    },
+    {
+      "path": "config/betterfortresses/neoforge-1_21/itemframes.json",
+      "sha1": "8244af7a9dcb14db6851ea9ef7f89d7d210b06be"
+    },
+    {
+      "path": "config/betterjungletemples-neoforge-1_21.toml",
+      "sha1": "268d576840536ec1098c7c0902622c4c6dea99a7"
+    },
+    {
+      "path": "config/bettermineshafts-neoforge-1_21.toml",
+      "sha1": "34a379b8db169b68ccd47cc568392b0e984877ea"
+    },
+    {
+      "path": "config/betteroceanmonuments-neoforge-1_21.toml",
+      "sha1": "2827b8ebefb6d91e6886970c656a85113d0c4739"
+    },
+    {
+      "path": "config/betterstrongholds-neoforge-1_21.toml",
+      "sha1": "9a344f54f80a0f1437e542e4b7b39deef89c3aed"
+    },
+    {
+      "path": "config/betterstrongholds/README.txt",
+      "sha1": "00ed29b440752cac0617bd7d2c44c971097e2c8c"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/README.txt",
+      "sha1": "ee9c20aeefab7187288a4289d129a3155efa5823"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/armorstands.json",
+      "sha1": "edb0d2fdf992e8985ebfb2e46087386646b1e425"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/itemframes.json",
+      "sha1": "3bfd6e98e4f9272c2907933daeac0027478cfb2f"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/ores.json",
+      "sha1": "6a620f0da18b0ae81aabd9fa51dcdf4c3e406e68"
+    },
+    {
+      "path": "config/betterstrongholds/neoforge-1_21/rareblocks.json",
+      "sha1": "9f1b323847f057d1ff92536c638cc9cc8122f741"
+    },
+    {
+      "path": "config/betterwitchhuts-neoforge-1_21.toml",
+      "sha1": "aa452838ef75b6d75ffecb24eff1981c9731c23e"
+    },
+    {
+      "path": "config/bosses_of_mass_destruction.json5",
+      "sha1": "e31000c44459219584440e097d728af959629ab1"
+    },
+    {
+      "path": "config/brewinandchewin-common.toml",
+      "sha1": "c2a20372081106d38de34cbd677632387d8554f8"
+    },
+    {
+      "path": "config/cataclysm-common.toml",
+      "sha1": "b0dc6b40a859434df049bbfe9ff5138da4a49483"
+    },
+    {
+      "path": "config/citadel-common.toml",
+      "sha1": "bc21817f0bd106c8bc68e7994d7bd0bdb43afb45"
+    },
+    {
+      "path": "config/combat_roll/server.json5",
+      "sha1": "7300ac568a9fbf7cc9c15729d1698815583bcda5"
+    },
+    {
+      "path": "config/comforts-common.toml",
+      "sha1": "9f35d6dfdcbc8773d8a057bffbfac5c8d9ed1b0a"
+    },
+    {
+      "path": "config/comforts-server.toml",
+      "sha1": "28ab4c7c925eff47d552dc3ef7eb404ddfc6336f"
+    },
+    {
+      "path": "config/creativecore.json",
+      "sha1": "b97078641402978a24ffe8af190038943b99438a"
+    },
+    {
+      "path": "config/cristellib/ad_astra/structure_placement_config.json5",
+      "sha1": "5769fd0ed3471a34b2c185bcdb1b264241fcb191"
+    },
+    {
+      "path": "config/cristellib/ad_astra/structure_toggle_config.json5",
+      "sha1": "d6ca63f5a785c3d4548c0c4e49225545a66e975e"
+    },
+    {
+      "path": "config/cristellib/aether/structure_placement_config.json5",
+      "sha1": "e8df15f8935d3ced032290a2c0edf96489972dde"
+    },
+    {
+      "path": "config/cristellib/aether/structure_toggle_config.json5",
+      "sha1": "bf5faa7b31d79d0dc25bc0fc2f4dee9edee7a903"
+    },
+    {
+      "path": "config/cristellib/apotheosis/structure_placement_config.json5",
+      "sha1": "85247580d1759d46f5d50b9886f620c138153dd8"
+    },
+    {
+      "path": "config/cristellib/apotheosis/structure_toggle_config.json5",
+      "sha1": "09b6b980720ef954343a9050df805d4cedabc6d6"
+    },
+    {
+      "path": "config/cristellib/auto_config_settings.json5",
+      "sha1": "86e80a015389a07a3953d6bc3a00cb7f26e5b5e1"
+    },
+    {
+      "path": "config/cristellib/betterdeserttemples/structure_placement_config.json5",
+      "sha1": "efa09788947cf8f5658aeb5e15010e17c81e6020"
+    },
+    {
+      "path": "config/cristellib/betterdeserttemples/structure_toggle_config.json5",
+      "sha1": "89d6db1d78f6feb084537ce4d347c1199ca9694d"
+    },
+    {
+      "path": "config/cristellib/betterdungeons/structure_placement_config.json5",
+      "sha1": "456894987ae790b725213c3c77dc2a95968373f0"
+    },
+    {
+      "path": "config/cristellib/betterdungeons/structure_toggle_config.json5",
+      "sha1": "e14010c0664b80e8b6b5cc1aca4dc9b9437901e2"
+    },
+    {
+      "path": "config/cristellib/betterfortresses/structure_placement_config.json5",
+      "sha1": "7cc783bfda640a628bd3431cf885b59f96348f27"
+    },
+    {
+      "path": "config/cristellib/betterfortresses/structure_toggle_config.json5",
+      "sha1": "0cc51decee529f5ea60a409bbba56e7ca8b57842"
+    },
+    {
+      "path": "config/cristellib/betterjungletemples/structure_placement_config.json5",
+      "sha1": "a603fe2f3660000fb45182762d49074a1a2c5bb3"
+    },
+    {
+      "path": "config/cristellib/betterjungletemples/structure_toggle_config.json5",
+      "sha1": "93791da44bd21e2b9555b269869918107469159b"
+    },
+    {
+      "path": "config/cristellib/bettermineshafts/structure_placement_config.json5",
+      "sha1": "190a3ffd0885a6244229c1c3ba2a245f24a31234"
+    },
+    {
+      "path": "config/cristellib/bettermineshafts/structure_toggle_config.json5",
+      "sha1": "d8b7011910d102fa07461076fc6b011c9e7d3fd9"
+    },
+    {
+      "path": "config/cristellib/betteroceanmonuments/structure_placement_config.json5",
+      "sha1": "95aef21f9817f0ff2ad9c9913c710cc6b0fd3f4b"
+    },
+    {
+      "path": "config/cristellib/betteroceanmonuments/structure_toggle_config.json5",
+      "sha1": "64bebd75846f47bf6bf40261371bf25cc230215a"
+    },
+    {
+      "path": "config/cristellib/betterstrongholds/structure_placement_config.json5",
+      "sha1": "1b2cb16ec527805f0cd58bc0a498f39aaf53dfaf"
+    },
+    {
+      "path": "config/cristellib/betterstrongholds/structure_toggle_config.json5",
+      "sha1": "9f4a6f0d5b25bd69cefc60c685a46027a1d5c1e2"
+    },
+    {
+      "path": "config/cristellib/betterwitchhuts/structure_placement_config.json5",
+      "sha1": "e814ebf7cc73ce9b220df6904e4b0c131aa596fc"
+    },
+    {
+      "path": "config/cristellib/betterwitchhuts/structure_toggle_config.json5",
+      "sha1": "c38ccb5e0192dcbfebb8d2e6ff4429e856124550"
+    },
+    {
+      "path": "config/cristellib/born_in_chaos_v1/structure_placement_config.json5",
+      "sha1": "c6c3311468a336f26b262595750d855bc0be2bc2"
+    },
+    {
+      "path": "config/cristellib/born_in_chaos_v1/structure_toggle_config.json5",
+      "sha1": "b4228b57fae9ee10b6e54b387d4fb746fe8fc7a1"
+    },
+    {
+      "path": "config/cristellib/bosses_of_mass_destruction/structure_placement_config.json5",
+      "sha1": "5a65327b259307077ae9e5b6328f2f63d3739721"
+    },
+    {
+      "path": "config/cristellib/bosses_of_mass_destruction/structure_toggle_config.json5",
+      "sha1": "aaa3afa71340c954887d299720b6fd9802a4515a"
+    },
+    {
+      "path": "config/cristellib/built_in_packs.json5",
+      "sha1": "9cbd8a2b1443834b050d62e30412ea95d2672a56"
+    },
+    {
+      "path": "config/cristellib/cataclysm/structure_placement_config.json5",
+      "sha1": "e9c4558d1796c3052dba8c23f2b7ef682f904c18"
+    },
+    {
+      "path": "config/cristellib/cataclysm/structure_toggle_config.json5",
+      "sha1": "5475297789d5fb659cd42f859e2ab5f1d4f8509e"
+    },
+    {
+      "path": "config/cristellib/deeperdarker/structure_placement_config.json5",
+      "sha1": "443fded5c805b910c49c481e1865c389466f8bf1"
+    },
+    {
+      "path": "config/cristellib/deeperdarker/structure_toggle_config.json5",
+      "sha1": "6e186ccd710a9d5f51e00b119308ab069da8ba39"
+    },
+    {
+      "path": "config/cristellib/dungeons_arise/structure_placement_config.json5",
+      "sha1": "0278dd761ca7fc52ee99270b313358040c8573c8"
+    },
+    {
+      "path": "config/cristellib/dungeons_arise/structure_toggle_config.json5",
+      "sha1": "9c71a18a17bc905d64a2c45d78b44ae30ce8e6e6"
+    },
+    {
+      "path": "config/cristellib/explorify/structure_placement_config.json5",
+      "sha1": "d0d39036b4efbd3eaf37e74df58f586873be13ed"
+    },
+    {
+      "path": "config/cristellib/explorify/structure_toggle_config.json5",
+      "sha1": "41459402d35785e43b4fdc9985bf527936340f5f"
+    },
+    {
+      "path": "config/cristellib/graveyard/structure_placement_config.json5",
+      "sha1": "89ae17e7c2f34472e9dd61275cd8afb1703de834"
+    },
+    {
+      "path": "config/cristellib/graveyard/structure_toggle_config.json5",
+      "sha1": "4e964b7bbf606cce0f01fc8ce0d1f31c25f37bd7"
+    },
+    {
+      "path": "config/cristellib/incendium/structure_placement_config.json5",
+      "sha1": "c16f50055ca52c33b137cf86f52b6f332063be15"
+    },
+    {
+      "path": "config/cristellib/incendium/structure_toggle_config.json5",
+      "sha1": "a3122bd8f42e5a9d5f1b1b0743607d3baae77731"
+    },
+    {
+      "path": "config/cristellib/irons_spellbooks/structure_placement_config.json5",
+      "sha1": "e81ac4dfbbe5881c87c41b9806a3659a9fdc4ec7"
+    },
+    {
+      "path": "config/cristellib/irons_spellbooks/structure_toggle_config.json5",
+      "sha1": "097754f1bc9088605aefda4d626485702b455d05"
+    },
+    {
+      "path": "config/cristellib/mowziesmobs/structure_placement_config.json5",
+      "sha1": "4b91875c949712c6b99716a69525bef30c09bc14"
+    },
+    {
+      "path": "config/cristellib/mowziesmobs/structure_toggle_config.json5",
+      "sha1": "8e9bc6a5fe4ec197170e56fde70d44b9d104e212"
+    },
+    {
+      "path": "config/cristellib/mr_dungeons_andtaverns/structure_placement_config.json5",
+      "sha1": "35e19273bebc267f1145cfc5b2d316a29bcc5b93"
+    },
+    {
+      "path": "config/cristellib/mr_dungeons_andtaverns/structure_toggle_config.json5",
+      "sha1": "84f63f25fe7b63fe04d0904f01182ef6c734d859"
+    },
+    {
+      "path": "config/cristellib/nullscape/structure_placement_config.json5",
+      "sha1": "ec672c7c24b56fbcc1757e7b46341925abf5698f"
+    },
+    {
+      "path": "config/cristellib/nullscape/structure_toggle_config.json5",
+      "sha1": "30c9143b60cb7aee147e7a4aa70b5a1d8620e31d"
+    },
+    {
+      "path": "config/cristellib/structory/structure_placement_config.json5",
+      "sha1": "e3a36676beb51b50fe845fe80162a664c206b61b"
+    },
+    {
+      "path": "config/cristellib/structory/structure_toggle_config.json5",
+      "sha1": "ad5e50b401e3b20608996f2971154d8ba724ce26"
+    },
+    {
+      "path": "config/cristellib/supplementaries/structure_placement_config.json5",
+      "sha1": "1251a2a602e2ca7c12fddbd79abe5c181c9a4a36"
+    },
+    {
+      "path": "config/cristellib/supplementaries/structure_toggle_config.json5",
+      "sha1": "00f18a97ea7d8e0ab3de7154c0782ead89cf05a4"
+    },
+    {
+      "path": "config/cristellib/terralith/structure_placement_config.json5",
+      "sha1": "ae59595b56ba019f89b45ac11db28bbfb8634ccb"
+    },
+    {
+      "path": "config/cristellib/terralith/structure_toggle_config.json5",
+      "sha1": "0ef0c2ef11de4730feb16b7a54dbca40bbe01cf1"
+    },
+    {
+      "path": "config/cristellib/the_bumblezone/structure_placement_config.json5",
+      "sha1": "ea30fb4cbcbe56475a95974f5bdc5aeb5ecd8b51"
+    },
+    {
+      "path": "config/cristellib/the_bumblezone/structure_toggle_config.json5",
+      "sha1": "3bb49dbbbc947e827665ff055f0a627c9b8f7aaf"
+    },
+    {
+      "path": "config/cristellib/undergarden/structure_placement_config.json5",
+      "sha1": "74510f9bbab7b629dda86fdf49c9e1991457ce9a"
+    },
+    {
+      "path": "config/cristellib/undergarden/structure_toggle_config.json5",
+      "sha1": "f97fc2c1acdfd6456f6f0e583d91025fc237f38e"
+    },
+    {
+      "path": "config/curios-common.toml",
+      "sha1": "2805359d4ad1ce08ef52cc73f84a96dafdc41024"
+    },
+    {
+      "path": "config/curios-server.toml",
+      "sha1": "8ccde45d5edd3767324231935fe07ac2318a0eb5"
+    },
+    {
+      "path": "config/deeperdarker-common.toml",
+      "sha1": "24341283bedcbfda0a3c079cf23044d0b2db9c71"
+    },
+    {
+      "path": "config/easy_npc/custom_skin.cfg",
+      "sha1": "53e3bb27483eda3744484e6937b5fdcbc5641631"
+    },
+    {
+      "path": "config/easy_npc/dialog_options.cfg",
+      "sha1": "d37e0f3eb989749585938dd0ac6b383de7a4ff69"
+    },
+    {
+      "path": "config/easy_npc/npc_base.cfg",
+      "sha1": "f102688a66f5ae00953ea5c61241f2bdf2c06d2a"
+    },
+    {
+      "path": "config/easy_npc/remote_texture.cfg",
+      "sha1": "45b0e3088c62ed300b6a6965dd50c50f3c617e20"
+    },
+    {
+      "path": "config/easy_npc/render_entity_type_support.cfg",
+      "sha1": "77aa62f5e5f3058a533b3fb4c763f0c902aa008b"
+    },
+    {
+      "path": "config/easy_npc/security.cfg",
+      "sha1": "90134c329a348b12486e35818796ce54082c8d70"
+    },
+    {
+      "path": "config/easy_npc/spawner_type.cfg",
+      "sha1": "55e7087408cfc504f4ef552842825029d367de26"
+    },
+    {
+      "path": "config/easy_npc/storage.cfg",
+      "sha1": "ae167ced1ed2fb91eb32d101a2ae4d341ecf88aa"
+    },
+    {
+      "path": "config/endermanoverhaul.jsonc",
+      "sha1": "734dd442161e97ff8e1435267ec38f06880fae18"
+    },
+    {
+      "path": "config/farmersdelight-common.toml",
+      "sha1": "94acfbb88ae7c6618e0650aaa867eaaef8b9783a"
+    },
+    {
+      "path": "config/ferritecore-mixin.toml",
+      "sha1": "117f758af35aac859c535d5d2da96c5747a87aea"
+    },
+    {
+      "path": "config/fml.toml",
+      "sha1": "9fca24533100755c12e7d1a82f8c524d0a163ff6"
+    },
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "sha1": "c40be8df22bfcc35e06a15d2ac78f32da9febadf"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/class_selection.snbt",
+      "sha1": "ac771257cd06d590d9f5261a90cf76fddddfa8bf"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/getting_started.snbt",
+      "sha1": "942acbb933fde03d7eda901b69c47f31873ae722"
+    },
+    {
+      "path": "config/ftbquests/quests/lang/en_us/chapter.snbt",
+      "sha1": "861a262bc5f2df22f14c028e817b0033eab7e744"
+    },
+    {
+      "path": "config/ftbquests/quests/lang/en_us/chapters/class_selection.snbt",
+      "sha1": "46b5a3fb13dec55da5118c02fbab735a352a4405"
+    },
+    {
+      "path": "config/ftbquests/quests/lang/en_us/chapters/getting_started.snbt",
+      "sha1": "2de12da3782dbe1e28e08d7f45417ecd4186f6a0"
+    },
+    {
+      "path": "config/ftbteams-server.snbt",
+      "sha1": "d7f7b121c0b1511fea41fedefcd9094c577f1604"
+    },
+    {
+      "path": "config/graveyard/graveyard.json5",
+      "sha1": "bddeb53783d014a374da906b63f0217eb7f9828f"
+    },
+    {
+      "path": "config/guardvillagers-common.toml",
+      "sha1": "179a57dc70770f742cecba95e1705557dc80cd86"
+    },
+    {
+      "path": "config/guardvillagers-startup.toml",
+      "sha1": "5d2a583ff1d647c6eb1dbcb1586c7e3ad5ecdfb6"
+    },
+    {
+      "path": "config/iris.properties",
+      "sha1": "53ab04a662ade7fdfe98b0e8e5a6ecc6e7321d04"
+    },
+    {
+      "path": "config/irons_spellbooks-server.toml",
+      "sha1": "cd2ef1556b033d39ea10f40f629bc5f181bbc821"
+    },
+    {
+      "path": "config/irons_spellbooks_spell_config/global_config.json",
+      "sha1": "3fd1649e33039ce955191888a01c0742aa31a0f9"
+    },
+    {
+      "path": "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt",
+      "sha1": "807d5249c2376258446ad838f14360ef9e1d4fd7"
+    },
+    {
+      "path": "config/jade/server-plugin-overrides.json",
+      "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f"
+    },
+    {
+      "path": "config/jade/sort-order.json",
+      "sha1": "f730ee4ac73b4b1b013c94d566ef8bd948d7fc32"
+    },
+    {
+      "path": "config/jei/server/world/default/jei-server.ini",
+      "sha1": "3b29a935a0381ea91b117a759180362b33f2a732"
+    },
+    {
+      "path": "config/lithium.properties",
+      "sha1": "fdaff5073afcf606c7a1a19de4c1106f878f857d"
+    },
+    {
+      "path": "config/lithostitched.json",
+      "sha1": "9ae03c2dafdba47d9518aae1865d20e5abadbe03"
+    },
+    {
+      "path": "config/modernfix-common.toml",
+      "sha1": "84439141a9dbc2f96212967ea8437d420d8d9c8e"
+    },
+    {
+      "path": "config/modernfix-mixins.properties",
+      "sha1": "de9a401766aed247a6e75ac9a675b8dceec9c923"
+    },
+    {
+      "path": "config/moonlight-common.toml",
+      "sha1": "1f62002e06c865342690eea17511a19503da3d5d"
+    },
+    {
+      "path": "config/mowziesmobs-common.toml",
+      "sha1": "deec1315d9c15484f26eeddfe25abe3594bcf79a"
+    },
+    {
+      "path": "config/mutantmonsters-common.toml",
+      "sha1": "5c14f900d1d74d9b9d2b87bd35e5b0df7825d147"
+    },
+    {
+      "path": "config/mutantmonsters-server.toml",
+      "sha1": "2bee2a13266de8ac318d85ad00142d551cedff52"
+    },
+    {
+      "path": "config/neoforge-common.toml",
+      "sha1": "2e904b9a9bf2c03e8dfe4d0b3b43dee9965c062b"
+    },
+    {
+      "path": "config/neoforge-server.toml",
+      "sha1": "536538f1f29efb49318318113530bd4fd74c235b"
+    },
+    {
+      "path": "config/paxi-neoforge-1_21.toml",
+      "sha1": "695bbb083f731edb93c38c547b1771cc531f20ec"
+    },
+    {
+      "path": "config/paxi/datapack_load_order.json",
+      "sha1": "6aff9afed05022c305c8ef2a81a7bb8208144068"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "path": "config/placebo.cfg",
+      "sha1": "a3d7b80b1073ac5baaccaa5691c3fa8409fa4827"
+    },
+    {
+      "path": "config/puffish_skills/config.json",
+      "sha1": "b5b81101a7458b4c026d44b7dbd505105c5c5514"
+    },
+    {
+      "path": "config/resourceful-config-web.json",
+      "sha1": "bc7d0ae4463b5454dc2474d9c6da02a2750f0fa8"
+    },
+    {
+      "path": "config/simplyswords/compatibility.toml",
+      "sha1": "5040fe9878b3effc19a554a449de633aed6dd0cf"
+    },
+    {
+      "path": "config/simplyswords/gem_powers.toml",
+      "sha1": "568e9210b1e95509d9d8ff2639f6d64502a7a02a"
+    },
+    {
+      "path": "config/simplyswords/general.toml",
+      "sha1": "d2fefc65cc6bb3fde306b657918babb64b2cf538"
+    },
+    {
+      "path": "config/simplyswords/gui.toml",
+      "sha1": "69205c83e7995a6e5c7f0722da1b85d9e808430e"
+    },
+    {
+      "path": "config/simplyswords/loot.toml",
+      "sha1": "06ae15d9c0b56021316983f0ef82f5c64a4e152b"
+    },
+    {
+      "path": "config/simplyswords/status_effects.toml",
+      "sha1": "acad40876fdc4838448733d488bd5fe6031984cc"
+    },
+    {
+      "path": "config/simplyswords/unique_effects.toml",
+      "sha1": "030cae3545d24e055d07be74cd2dfe7cf1cd53ba"
+    },
+    {
+      "path": "config/simplyswords/weapon_attributes.toml",
+      "sha1": "3d94fbb2bac9951c2e067f38d5cdd81c42f7eab2"
+    },
+    {
+      "path": "config/sophisticatedbackpacks-common.toml",
+      "sha1": "faab0a1537b5377ed89cf1a2f6e660116a15891b"
+    },
+    {
+      "path": "config/sophisticatedbackpacks-server.toml",
+      "sha1": "82c346539c0f9a782bafadd620d75e3ef3929d20"
+    },
+    {
+      "path": "config/sophisticatedcore-common.toml",
+      "sha1": "c906f83d996d891197c86d55357f0aace5f0d799"
+    },
+    {
+      "path": "config/sophisticatedstorage-common.toml",
+      "sha1": "a12b537ae9fdf322b707ee75e78ba81fa54275aa"
+    },
+    {
+      "path": "config/sophisticatedstorage-server.toml",
+      "sha1": "dc8c4545ac96ae64fcf3c7b8e855bbe530ae7f73"
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "sha1": "d28f5f62aebcbe96ce0ad333b8cb8298776d20f8"
+    },
+    {
+      "path": "config/spark/config.json",
+      "sha1": "33b6644f61573b11848cde9419529737418e0207"
+    },
+    {
+      "path": "config/spark/tmp-client/about.txt",
+      "sha1": "a63da50166561c948dc39484f0d88990cdbe29a0"
+    },
+    {
+      "path": "config/supplementaries-common.toml",
+      "sha1": "8ca97c7cdc29e66c4acccce56523942e5130e29f"
+    },
+    {
+      "path": "config/tacz-common.toml",
+      "sha1": "053366d28f3ee9c92f96a3524e74436b1b5e120e"
+    },
+    {
+      "path": "config/tacz-pre.toml",
+      "sha1": "00508fee6886dc4fb6271c76dab70ecf3cd05a4d"
+    },
+    {
+      "path": "config/tacz-server.toml",
+      "sha1": "b781c991ce810845a3b5145ea4f27744c9739914"
+    },
+    {
+      "path": "config/tectonic.json",
+      "sha1": "a49cbe958d4c45c59783b426a5079ad83ed2a206"
+    },
+    {
+      "path": "config/terralith.json",
+      "sha1": "e78e92ea51ed500453dbf8872da461c854e63569"
+    },
+    {
+      "path": "config/the_bumblezone/bee_aggression.toml",
+      "sha1": "f5307ba00bb576b52071634f7d41c36afc59089b"
+    },
+    {
+      "path": "config/the_bumblezone/dimension.toml",
+      "sha1": "325d982251e1000580ef15c58b1fa8518c76cdf5"
+    },
+    {
+      "path": "config/the_bumblezone/general.toml",
+      "sha1": "9715931c805ef5b85de340aa715351c766b8d26f"
+    },
+    {
+      "path": "config/the_bumblezone/mod_compatibility.toml",
+      "sha1": "f9b8f7edc9e7d818f075aadc77bc17d1bc56a542"
+    },
+    {
+      "path": "config/the_bumblezone/worldgen.toml",
+      "sha1": "3f0ad097c6a97ebe7551caac5f34b7a7dc1c89a7"
+    },
+    {
+      "path": "config/towns_and_towers/structure_enable_or_disable_new.json5",
+      "sha1": "87b5e4771c01d665fc630a781cef62cf0dfbaf82"
+    },
+    {
+      "path": "config/towns_and_towers/structure_rarity_new.json5",
+      "sha1": "93d5d84090cccdd1fb787ca27e5b100737158b4d"
+    },
+    {
+      "path": "config/undergarden-common.toml",
+      "sha1": "bafd49558921e78825e400e7d1953c41d509251f"
+    },
+    {
+      "path": "config/vanilla_structures/placement_structure_config.json5",
+      "sha1": "2df88f9da1e31229125fc81ee57ce897f54f0cb5"
+    },
+    {
+      "path": "config/vanilla_structures/toggle_structure_config.json5",
+      "sha1": "1d3a26ff34edb8091a9deee5124bd4d349d97731"
+    },
+    {
+      "path": "config/villagertradingplus/villagertradingplus-1.0-config.json5",
+      "sha1": "920ba2a06d5646e6f3c7a01a77323224e6e6fa9b"
+    },
+    {
+      "path": "config/vivecraft-server-config.toml",
+      "sha1": "b70c80d85db87be9d3427583bc59f238e1cc10a9"
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "sha1": "886d37bd1701c7658944019a2c654f2a219eeeb6"
+    },
+    {
+      "path": "config/xaero/lib/common.cfg",
+      "sha1": "8ae8d6ea0330bec2c0db28b109a12443708f1e7b"
+    },
+    {
+      "path": "config/xaero/lib/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "config/xaero/minimap/common.cfg",
+      "sha1": "de09f45b29b264432b80d34bb0c336bd552fb9ee"
+    },
+    {
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2"
+    },
+    {
+      "path": "mods/Adorn-6.3.1+1.21.1-neoforge.jar",
+      "sha1": "bc117d78ce7a76ce3013497587f93d35f2a73d2f"
+    },
+    {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+      "sha1": "9762244f9c116c85a6af3469da686650ed455bb1"
+    },
+    {
+      "path": "mods/Apotheosis-1.21.1-8.9.0.jar",
+      "sha1": "2d8b59070a221bcc2e3ea08b3b48cbf034b77c71"
+    },
+    {
+      "path": "mods/ApothicAttributes-1.21.1-2.11.0.jar",
+      "sha1": "7ff0e452e10cb582c188626a413037e63db9ca04"
+    },
+    {
+      "path": "mods/ApothicEnchanting-1.21.1-1.6.4.jar",
+      "sha1": "d88e75b60e97dae8054ee10f3a92aa2bb812b8b9"
+    },
+    {
+      "path": "mods/ApothicSpawners-1.21.1-1.4.0.jar",
+      "sha1": "b3be29751daea738e691db8949cce079e5aae3be"
+    },
+    {
+      "path": "mods/BOMD-NeoForge-1.21-1.3.3.jar",
+      "sha1": "446ff63afb858ad49149d24b72541739de83d38d"
+    },
+    {
+      "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+      "sha1": "bc86c776779b16dec386f4b667ff46d9e2ecb88d"
+    },
+    {
+      "path": "mods/CameraOverhaul-v2.1.2-neoforge+mc1.21-1.21.1.jar",
+      "sha1": "bffa09a609a1c59efe976e00e8c83dd484fc7ba8"
+    },
+    {
+      "path": "mods/CerbonsAPI-NeoForge-1.21-1.3.0.jar",
+      "sha1": "3f0d3eed4633d9ef3a713de4b39ee4e683aa9389"
+    },
+    {
+      "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c"
+    },
+    {
+      "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+      "sha1": "64b06920d5af018ae39f95fb32543e25f620e093"
+    },
+    {
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
+      "sha1": "820f9d39efac80b25feb72639dc35e21c748fe71"
+    },
+    {
+      "path": "mods/DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar",
+      "sha1": "d5f8afffd14aa5b32ae607967f04c772a763267b"
+    },
+    {
+      "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+      "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2"
+    },
+    {
+      "path": "mods/DungeonsArise-1.21.1-2.1.68-release.jar",
+      "sha1": "c651339154da7b9e9cf47a80fdef22c4d59cad5c"
+    },
+    {
+      "path": "mods/Explorify v1.6.6.mod.jar",
+      "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063"
+    },
+    {
+      "path": "mods/Falling Leaves-1.0.jar",
+      "sha1": "44900fc3f297669ddc432037b4e401aeb4409d23"
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657"
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "sha1": "f991166f7c82b493481c876e3c83c9fac4159671"
+    },
+    {
+      "path": "mods/Incendium_1.21.x_v5.4.4.jar",
+      "sha1": "40da6da25ec45c4d88447733255e4281b6f22fef"
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha1": "88ee316e68900080b017f60c12162e2731924cf8"
+    },
+    {
+      "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "sha1": "f0310277167c82fd16a5c2bab220b5c5c262f133"
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc"
+    },
+    {
+      "path": "mods/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+      "sha1": "c9981cf323d5e0fd49387ad20dafec1f58b2c88d"
+    },
+    {
+      "path": "mods/Nullscape_1.21.x_v1.2.14.jar",
+      "sha1": "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd"
+    },
+    {
+      "path": "mods/ObsidianUI-neoforge-0.2.9+mc1.21.1.jar",
+      "sha1": "0fc75757e7976e2b2c6fd8d048e6cec71d5aa787"
+    },
+    {
+      "path": "mods/ParCool-1.21.1-4.0.2.0.jar",
+      "sha1": "34f1f737127c523c2f228557caac1b1c14edf0c1"
+    },
+    {
+      "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",
+      "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140"
+    },
+    {
+      "path": "mods/Paxi-1.21.1-NeoForge-5.1.3.jar",
+      "sha1": "7140974a26a2cd79cdc7b85ab4e834916eacc7f1"
+    },
+    {
+      "path": "mods/Placebo-1.21.1-9.9.4.jar",
+      "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13"
+    },
+    {
+      "path": "mods/RyoamicLights-neoforge-0.2.11+mc1.21.1.jar",
+      "sha1": "3f3e1b737d0f5b3388475f7cef8157a43f972e9c"
+    },
+    {
+      "path": "mods/Saros-Player-Ragdoll-NeoForge-1.21.1-2.0.5.jar",
+      "sha1": "40bf0c787f7e4d020c660566ffe3e7a1d3d68f48"
+    },
+    {
+      "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74"
+    },
+    {
+      "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
+      "sha1": "6227453d5b628b1009d6ec516a0da5b588849744"
+    },
+    {
+      "path": "mods/Structory_26.2_v1.3.7.jar",
+      "sha1": "8a9a1a1b3f74398310420b6fbe2c26ef142bed42"
+    },
+    {
+      "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224"
+    },
+    {
+      "path": "mods/The_Undergarden-1.21.1-0.9.6.jar",
+      "sha1": "75f1753eefa0b7b8e3afd7377deaf9fe71392476"
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91"
+    },
+    {
+      "path": "mods/YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar",
+      "sha1": "90529257dbd92558998c65178294bc7b2fd16a64"
+    },
+    {
+      "path": "mods/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+      "sha1": "73a660c13063450e555e5e2c015ae24d606b32b4"
+    },
+    {
+      "path": "mods/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+      "sha1": "832f2c17425debe74a9f267f4136f1a0f0221d19"
+    },
+    {
+      "path": "mods/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+      "sha1": "d6b7ce6cf351b09cbd23147ff166c35cfdc572e8"
+    },
+    {
+      "path": "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar",
+      "sha1": "6a14e1d8201f068ca87ef8333e471c5378955906"
+    },
+    {
+      "path": "mods/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+      "sha1": "4061ece2141475227646649046fc14c2da505922"
+    },
+    {
+      "path": "mods/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar",
+      "sha1": "fba629defdb92ad99ec4f411895afb6e19555a18"
+    },
+    {
+      "path": "mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+      "sha1": "5d06a5850af7c577612d4592706a8e156bbe1cbf"
+    },
+    {
+      "path": "mods/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar",
+      "sha1": "bbf6c91f4a2829c58bc024eaaab821986bc93de6"
+    },
+    {
+      "path": "mods/adastra-1.21.1-1.16.26-neoforge.jar",
+      "sha1": "b6c4560cc625a6847e016af576954ff1f0431d99"
+    },
+    {
+      "path": "mods/aether-1.21.1-1.5.10-neoforge.jar",
+      "sha1": "7554b1dd391b8dd06a810918ec705d0493f693eb"
+    },
+    {
+      "path": "mods/alexsmobs-1.22.17.jar",
+      "sha1": "5070e8070f60650d773bfd9f1d031496f8f50259"
+    },
+    {
+      "path": "mods/another_furniture-neoforge-4.0.3.jar",
+      "sha1": "36e2b147d86c31262bf8f7c571aeea683d71173d"
+    },
+    {
+      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246"
+    },
+    {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2"
+    },
+    {
+      "path": "mods/artifacts-neoforge-13.2.5.jar",
+      "sha1": "fb6cd3be2d034dde369ffd7558c95c6daa44189e"
+    },
+    {
+      "path": "mods/athena-neoforge-1.21.1-4.0.6.jar",
+      "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b"
+    },
+    {
+      "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
+      "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3"
+    },
+    {
+      "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
+    },
+    {
+      "path": "mods/born_in_chaos_Neoforge_1.21.1_1.7.6.jar",
+      "sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2"
+    },
+    {
+      "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
+      "sha1": "8c1786d2850bd15c3a2dd0f50fccfda09125faa5"
+    },
+    {
+      "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
+      "sha1": "6f5395f58139802edfde7cb9170279f92f291971"
+    },
+    {
+      "path": "mods/citadel-1.21.1-2.7.6.jar",
+      "sha1": "e0392370117ec16a721f8d65728944398de77607"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+    },
+    {
+      "path": "mods/combat_roll-neoforge-2.0.6+1.21.1.jar",
+      "sha1": "8b9676996e2b49520ac29d92e6068089c5f40baa"
+    },
+    {
+      "path": "mods/comforts-neoforge-9.0.5+1.21.1.jar",
+      "sha1": "21d6bee3821d62fe3356c51fb1d697871a3087ff"
+    },
+    {
+      "path": "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+      "sha1": "e0ba85038480d50a3816d5920014bfcccdbe7329"
+    },
+    {
+      "path": "mods/cratedelight-26.07.01-1.21-neoforge.jar",
+      "sha1": "23522b85b799a781ac9b3a60aa7dafd65bd3bc23"
+    },
+    {
+      "path": "mods/crawlondemand-1.21-1.21.5-1.2.0+neoforge.jar",
+      "sha1": "8aa13f9324597500f0740158c367c957f5221667"
+    },
+    {
+      "path": "mods/cristellib-neoforge-1.21.1-3.1.7.jar",
+      "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1"
+    },
+    {
+      "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+      "sha1": "0655348ff267e114dff016332ea7ed4527b43284"
+    },
+    {
+      "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f"
+    },
+    {
+      "path": "mods/dungeons-and-taverns-v4.4.4.jar",
+      "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3"
+    },
+    {
+      "path": "mods/easy_npc-neoforge-1.21.1-7.21.0.jar",
+      "sha1": "af20f15ae1cee67699c255cf584e572672a1d6df"
+    },
+    {
+      "path": "mods/easy_npc_bundle-neoforge-1.21.1-7.21.0.jar",
+      "sha1": "0ae1c00c0f914c1ea543fd772f63823df967d546"
+    },
+    {
+      "path": "mods/easy_npc_config_ui-neoforge-1.21.1-7.21.0.jar",
+      "sha1": "d50114abe6f3522c98e4e5fa9af9263848577bd0"
+    },
+    {
+      "path": "mods/endermanoverhaul-neoforge-1.21.1-2.0.3.jar",
+      "sha1": "f71aa503738f2e23a8d939b7ea9f96f2fe203f11"
+    },
+    {
+      "path": "mods/entity_model_features-3.3.12-1.21-neoforge.jar",
+      "sha1": "e9a163b77243cdfcb0ad3d698dc48a60cb8710e9"
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.7-1.21-neoforge.jar",
+      "sha1": "5fd97ee3a0a3bb8c223f26f196bdb5c9e9841923"
+    },
+    {
+      "path": "mods/explosiveenhancement-neoforge-1.21.1-1.2.0.jar",
+      "sha1": "84aa1cd862ac5053a7e5c722370556ac12ccead8"
+    },
+    {
+      "path": "mods/fallingtrees-neoforge-1.21.1-0.14.0.jar",
+      "sha1": "070260f182d10bdc23de5e8e9297bec0231e2bec"
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "sha1": "9563692efb708b6b568df27a01ec52f6311928ef"
+    },
+    {
+      "path": "mods/firstperson-neoforge-2.7.3-mc1.21.1.jar",
+      "sha1": "6e0be1de6a5aab6cda8496984376a0114cf5a840"
+    },
+    {
+      "path": "mods/ftb-library-neoforge-2101.1.40.jar",
+      "sha1": "e5f24391a447754dbc6d37d866981f47d67bb664"
+    },
+    {
+      "path": "mods/ftb-quests-neoforge-2101.1.39.jar",
+      "sha1": "d5a0de6ad0517fd843ea830b49b06287c0686906"
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306"
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+      "sha1": "2fb214ad87ef129d260232f6786716b85e438d58"
+    },
+    {
+      "path": "mods/grapplemod-neoforge-1.21.1-1.21.1-v13.jar",
+      "sha1": "eca50e36c425eab332482bbc62407f2276b9218a"
+    },
+    {
+      "path": "mods/graveyard-NEOFORGE-4.0.1+mc1.21.1.jar",
+      "sha1": "eda871e48b28eefa2be8067dad72c2d36e8f31ff"
+    },
+    {
+      "path": "mods/guardvillagers-2.4.12-1.21.1.jar",
+      "sha1": "a817f2263e93aad5bdbe65eeafd2f27489b47ccf"
+    },
+    {
+      "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
+      "sha1": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52"
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885"
+    },
+    {
+      "path": "mods/irons_lib-1.21.1-2.4.0.jar",
+      "sha1": "de1eda4fd210ac622ef8df8e3245366ca0da5491"
+    },
+    {
+      "path": "mods/irons_spellbooks-1.21.1-3.16.4.jar",
+      "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213"
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.483.jar",
+      "sha1": "ae62f3498c9cd45cc220201cb9c670d72a2398a0"
+    },
+    {
+      "path": "mods/keep-some-inventory-v2.0.1.jar",
+      "sha1": "1e3644f4532d053ff86ed3865c90726011a182f8"
+    },
+    {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237"
+    },
+    {
+      "path": "mods/lionfishapi-3.1.jar",
+      "sha1": "353ca00ed118eb67cf11085abbbd699884722326"
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "sha1": "88cdded5b617e19b4d2676948b5550699de23578"
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+      "sha1": "3dccc819f14bcc60b3683edd82ca8c5e64964229"
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "sha1": "394ceee6751bb4139972337828d6b2fb61272a85"
+    },
+    {
+      "path": "mods/moonlight-1.21.1-3.8.5-neoforge.jar",
+      "sha1": "81ba27c2eb618870937ecb6b344e16931617914b"
+    },
+    {
+      "path": "mods/mowziesmobs-1.21.1-1.8.2.jar",
+      "sha1": "d64475cd77444b056ece6472c79d40293dc63c6c"
+    },
+    {
+      "path": "mods/netherexotics-1.21.1-1.3.1.jar",
+      "sha1": "34e743e645a32435d5a2372414f5cbc1931610b9"
+    },
+    {
+      "path": "mods/noisium-neoforge-2.7.0+mc1.21-1.21.1.jar",
+      "sha1": "420b3a234d8f83fa6b24d8dd26333b6256af7911"
+    },
+    {
+      "path": "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+      "sha1": "137a878ed276a3dfab2715df1864d14f60bd3237"
+    },
+    {
+      "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
+      "sha1": "3a7f843ce3a4d24f8765a74bc5dde914b316b992"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c"
+    },
+    {
+      "path": "mods/puffish_skills-0.19.2-1.21-neoforge.jar",
+      "sha1": "e7439fa56036bfacf228269b8b89f10cbbba13fd"
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07"
+    },
+    {
+      "path": "mods/radium-mc1.21.1-0.13.1+git.4994e83.jar",
+      "sha1": "9e4d01da859e98cfba4ee18604aaa7cb1211f67d"
+    },
+    {
+      "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031"
+    },
+    {
+      "path": "mods/resourcefullib-neoforge-1.21-3.0.12.jar",
+      "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df"
+    },
+    {
+      "path": "mods/simplyswords-neoforge-1.70.2-1.21.1.jar",
+      "sha1": "05b074ff774467f1fe9fb5592151b7845c321cbc"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar",
+      "sha1": "b2533787ed4f43d2dda616b3770c616690f6f626"
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+      "sha1": "63a84fe0e3bb78fdaa55a0b2e6d97b00c3765d79"
+    },
+    {
+      "path": "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
+      "sha1": "f85718b839c7d330a8b8574de759d7edf13da672"
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.21.1-1.6.22.2244.jar",
+      "sha1": "10684011407cc1c2b459ec90f2932c8c6f3e2366"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+      "sha1": "f1903e867a71cbdc3078caf957372b9959482cfb"
+    },
+    {
+      "path": "mods/spark-1.10.124-neoforge.jar",
+      "sha1": "9430cc2ab64ff89d698be593769fb9f9ee4efae6"
+    },
+    {
+      "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
+      "sha1": "61932662ec2d95634a7685543a58b2cc99125e11"
+    },
+    {
+      "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
+      "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303"
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+      "sha1": "760cfbbd52783213567d4d7b167caafd1654854b"
+    },
+    {
+      "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
+      "sha1": "db15156eec4320c2997c4dd4948119472de01224"
+    },
+    {
+      "path": "mods/the_bumblezone-7.20.0+1.21.1-neoforge.jar",
+      "sha1": "44dba5d07207b64be19f975f7ff90416bbe936b8"
+    },
+    {
+      "path": "mods/thefinalgoatman-1.21.1-1.0.jar",
+      "sha1": "3b87c2fc29fbad712c92da53fd3c854763ecb5b6"
+    },
+    {
+      "path": "mods/trashslot-neoforge-1.21.1-21.1.11.jar",
+      "sha1": "ce09d0128e6a7d225e731e1307f9c1deddac209a"
+    },
+    {
+      "path": "mods/travelersbackpack-neoforge-1.21.1-10.1.42.jar",
+      "sha1": "a20421c6932beff5b1790621ce147be365b6bdbb"
+    },
+    {
+      "path": "mods/village_bounties-1.3_1.21.1.jar",
+      "sha1": "56184c5cec59438fbbcfe52d94814f94feb96564"
+    },
+    {
+      "path": "mods/villagertradingplus-neoforge-mc1.21.1-1.1.1.jar",
+      "sha1": "8ffd86625d67bd911d7f2e90ef5b2f67ab3630ef"
+    },
+    {
+      "path": "mods/visuality-forge-3.0.0.jar",
+      "sha1": "9786f023733a302b582b7349336e1ab47e93823e"
+    },
+    {
+      "path": "mods/vivecraft-1.21.1-1.3.15-neoforge.jar",
+      "sha1": "af9ef85e94841ff7584cea6dd3915fc3999d9490"
+    },
+    {
+      "path": "mods/waystones-neoforge-1.21.1-21.1.47.jar",
+      "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8"
+    },
+    {
+      "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00"
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
+      "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+	quest.0000000000000004.title: "Welcome, Adventurer"
+	quest.0000000000000004.quest_desc: ["Welcome to NexusVR! Pick ONE class below to receive your starting kit. You can mix and match later - this just gives you a head start."]
+	quest.0000000000000005.title: "Warrior"
+	quest.0000000000000005.quest_desc: ["A melee specialist. Iron sword, shield and full iron armor."]
+	quest.0000000000000006.title: "Ranger"
+	quest.0000000000000006.quest_desc: ["A ranged specialist. Bow, 64 arrows and light leather armor."]
+	quest.0000000000000007.title: "Mage"
+	quest.0000000000000007.quest_desc: ["A magic specialist. Golden apples, XP and books to fuel your spellcraft (Iron's Spells)."]
+	quest.0000000000000008.title: "Berserker"
+	quest.0000000000000008.quest_desc: ["A high-damage bruiser. Iron axe, iron armor and golden apples."]
+	quest.0000000000000009.title: "Scout"
+	quest.0000000000000009.quest_desc: ["An explorer. Pickaxe, torches, boat and a compass for long journeys."]
+}
