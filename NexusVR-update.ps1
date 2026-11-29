@@ -38,5 +38,17 @@ foreach ($c in $changed) {
     if (Test-Path $src) { Copy-Item -Force $src $dst }
 }
 
+# Remove stale mods: JARs in mods/ that are no longer in the manifest.
+$manifestMods = @($manifest.files | Where-Object { $_.path -like 'mods/*' } | ForEach-Object { $_.path })
+$modDir = Join-Path $Instance 'mods'
+if (Test-Path $modDir) {
+    foreach ($f in Get-ChildItem $modDir -Filter '*.jar') {
+        if ($manifestMods -notcontains ('mods/' + $f.Name)) {
+            Remove-Item $f.FullName -Force
+            Write-Host "  Removed stale mod: $($f.Name)"
+        }
+    }
+}
+
 $Version | Set-Content (Join-Path $Instance 'NexusVR-version.txt') -NoNewline
 Write-Host "Done. Version $Version"
