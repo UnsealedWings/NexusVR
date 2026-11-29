@@ -118,6 +118,7 @@ REM =================================================
 :update
 echo Checking for updates...
 curl.exe -sL -o "%TEMP_DIR%\manifest.json" "%BASE_URL%/manifest.json"
+curl.exe -sL -o "%TEMP_DIR%\NexusVR-update.ps1" "%BASE_URL%/NexusVR-update.ps1"
 if not exist "%TEMP_DIR%\manifest.json" (
     echo Could not reach the update server. Check your internet.
     pause & exit /b 1
@@ -135,17 +136,7 @@ if "!REMOTE_VER!"=="!LOCAL_VER!" (
 )
 echo Checking and downloading changed files...
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-  "$base='%BASE_URL%'; $inst='%INSTANCE%'; $tmp='%TEMP_DIR%'; $m=Get-Content (Join-Path $tmp 'manifest.json') -Raw | ConvertFrom-Json; $changed=@(); foreach($f in $m.files){ $rel=$f.path; $sha=$f.sha1; $dst=Join-Path $inst $rel; if(!(Test-Path $dst)){ $changed+=$rel } else { $h=(Get-FileHash -Path $dst -Algorithm SHA1).Hash.ToLower(); if($h -ne $sha){ $changed+=$rel } } }; $changed | Set-Content (Join-Path $tmp 'changed.txt'); Write-Host ('Changed files: ' + $changed.Count); foreach($c in $changed){ $url=$base+'/'+$c; $out=Join-Path $tmp $c; New-Item -ItemType Directory -Force -Path (Split-Path $out) | Out-Null; try { Invoke-WebRequest -Uri $url -OutFile $out -UseBasicParsing } catch { Write-Host ('  FAILED: '+$c) } }"
-
-echo.
-echo Applying updates...
-if exist "%TEMP_DIR%\changed.txt" (
-    powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-      "$inst='%INSTANCE%'; $tmp='%TEMP_DIR%'; $m=Get-Content (Join-Path $tmp 'manifest.json') -Raw | ConvertFrom-Json; foreach($f in $m.files){ $rel=$f.path; $src=Join-Path $tmp $rel; $dst=Join-Path $inst $rel; if(Test-Path $src){ Copy-Item -Force $src $dst } }; Write-Host Done."
-)
-
-echo !REMOTE_VER!> "%INSTANCE%\NexusVR-version.txt"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%TEMP_DIR%\NexusVR-update.ps1" -Base "%BASE_URL%" -Instance "%INSTANCE%" -Temp "%TEMP_DIR%" -Version "!REMOTE_VER!"
 
 echo.
 echo ==============================================
