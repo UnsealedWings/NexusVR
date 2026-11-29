@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -946,6 +946,10 @@
       "sha1": "6aff9afed05022c305c8ef2a81a7bb8208144068"
     },
     {
+      "path": "config/paxi/resourcepacks/FA+Player-v1.1.zip",
+      "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a"
+    },
+    {
       "path": "config/paxi/resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
     },
@@ -1252,6 +1256,10 @@
     {
       "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
       "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74"
+    },
+    {
+      "path": "mods/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar",
+      "sha1": "96d958fbd14713a3e50905b64d59d9fe31a26c63"
     },
     {
       "path": "mods/SimplyTooltips-neoforge-0.1.5.jar",
@@ -1590,6 +1598,10 @@
       "sha1": "05b074ff774467f1fe9fb5592151b7845c321cbc"
     },
     {
+      "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6"
+    },
+    {
       "path": "mods/sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar",
       "sha1": "b2533787ed4f43d2dda616b3770c616690f6f626"
     },
@@ -1668,6 +1680,10 @@
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
       "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00"
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a"
     },
     {
       "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
