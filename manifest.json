@@ -1,9 +1,13 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "files": [
     {
       "path": "config/Adorn.json5",
       "sha1": "db58a7effffe6dfec5bbb0cdd26e8eb233ed50c4"
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "sha1": "9b7f96c84c7056eda4f0ef56684355b27deb825f"
     },
     {
       "path": "config/accessories.json5",
