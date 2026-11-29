@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1502,6 +1502,10 @@
       "sha1": "ae62f3498c9cd45cc220201cb9c670d72a2398a0"
     },
     {
+      "path": "mods/kambrik-neoforge-8.0.0-beta.2.jar",
+      "sha1": "9e41688287925e7a65375d96f32eefca7ab2a821"
+    },
+    {
       "path": "mods/keep-some-inventory-v2.0.1.jar",
       "sha1": "1e3644f4532d053ff86ed3865c90726011a182f8"
     },
@@ -1552,6 +1556,10 @@
     {
       "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
       "sha1": "3a7f843ce3a4d24f8765a74bc5dde914b316b992"
+    },
+    {
+      "path": "mods/pandalib-neoforge-1.21.1-0.6.2.jar",
+      "sha1": "0d93a27bcb4ee06be500c333d7232e1d1fe02706"
     },
     {
       "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
