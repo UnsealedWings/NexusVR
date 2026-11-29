@@ -129,15 +129,14 @@ set "LOCAL_VER="
 if exist "%INSTANCE%\NexusVR-version.txt" set /p LOCAL_VER=<"%INSTANCE%\NexusVR-version.txt"
 
 if "!REMOTE_VER!"=="!LOCAL_VER!" (
-    echo You are up to date ^(version !LOCAL_VER!^).
-    pause & exit /b 0
+    echo Version matches ^(v!LOCAL_VER!^). Verifying files to be safe...
+) else (
+    echo Update available: v!LOCAL_VER! -^> v!REMOTE_VER!
 )
-
-echo Update available: v!LOCAL_VER! -^> v!REMOTE_VER!
-echo Downloading only the changed files...
+echo Checking and downloading changed files...
 
 powershell -NoProfile -ExecutionPolicy Bypass -Command ^
-  "$base='%BASE_URL%'; $inst='%INSTANCE%'; $tmp='%TEMP_DIR%'; $m=Get-Content (Join-Path $tmp 'manifest.json') -Raw | ConvertFrom-Json; $changed=@(); foreach($f in $m.files){ $rel=$f.path; $sha=$f.sha1; $dst=Join-Path $inst $rel; if(!(Test-Path $dst)){ $changed+=$rel } else { $h=(Get-FileHash -Path $dst -Algorithm SHA1).Hash.ToLower(); if($h -ne $sha){ $changed+=$rel } } }; $changed | Set-Content (Join-Path $tmp 'changed.txt'); Write-Host ('Changed files: ' + $changed.Count); foreach($c in $changed){ $url=$base+'/'+$c.Replace('\','/'); $out=Join-Path $tmp $c; New-Item -ItemType Directory -Force -Path (Split-Path $out) | Out-Null; try { Invoke-WebRequest -Uri $url -OutFile $out -UseBasicParsing } catch { Write-Host ('  FAILED: '+$c) } }"
+  "$base='%BASE_URL%'; $inst='%INSTANCE%'; $tmp='%TEMP_DIR%'; $m=Get-Content (Join-Path $tmp 'manifest.json') -Raw | ConvertFrom-Json; $changed=@(); foreach($f in $m.files){ $rel=$f.path; $sha=$f.sha1; $dst=Join-Path $inst $rel; if(!(Test-Path $dst)){ $changed+=$rel } else { $h=(Get-FileHash -Path $dst -Algorithm SHA1).Hash.ToLower(); if($h -ne $sha){ $changed+=$rel } } }; $changed | Set-Content (Join-Path $tmp 'changed.txt'); Write-Host ('Changed files: ' + $changed.Count); foreach($c in $changed){ $url=$base+'/'+$c; $out=Join-Path $tmp $c; New-Item -ItemType Directory -Force -Path (Split-Path $out) | Out-Null; try { Invoke-WebRequest -Uri $url -OutFile $out -UseBasicParsing } catch { Write-Host ('  FAILED: '+$c) } }"
 
 echo.
 echo Applying updates...
