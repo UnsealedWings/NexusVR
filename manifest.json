@@ -1,5 +1,5 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1580,6 +1580,10 @@
     {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
       "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60"
+    },
+    {
+      "path": "mods/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
+      "sha1": "4e830d13e6d605629e63a01f8ae1d8880796cba1"
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
