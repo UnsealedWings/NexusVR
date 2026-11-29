@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -7,7 +7,7 @@
     },
     {
       "path": "config/DistantHorizons.toml",
-      "sha1": "9b7f96c84c7056eda4f0ef56684355b27deb825f"
+      "sha1": "86490bd34f13b32c5369a1b0e116a7bd11b5713c"
     },
     {
       "path": "config/accessories.json5",
@@ -1290,10 +1290,6 @@
       "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13"
     },
     {
-      "path": "mods/RyoamicLights-neoforge-0.2.11+mc1.21.1.jar",
-      "sha1": "3f3e1b737d0f5b3388475f7cef8157a43f972e9c"
-    },
-    {
       "path": "mods/Saros-Player-Ragdoll-NeoForge-1.21.1-2.0.5.jar",
       "sha1": "40bf0c787f7e4d020c660566ffe3e7a1d3d68f48"
     },
@@ -1362,6 +1358,10 @@
       "sha1": "bbf6c91f4a2829c58bc024eaaab821986bc93de6"
     },
     {
+      "path": "mods/accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
+      "sha1": "0d0b07fa319a9f93c82873f9851ad35e100031f6"
+    },
+    {
       "path": "mods/adastra-1.21.1-1.16.26-neoforge.jar",
       "sha1": "b6c4560cc625a6847e016af576954ff1f0431d99"
     },
@@ -1394,6 +1394,10 @@
       "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b"
     },
     {
+      "path": "mods/automaticdoors-1.21.1-5.1.jar",
+      "sha1": "f98f33876057d91f07a4c93ad076b3dedcac25ba"
+    },
+    {
       "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
       "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3"
     },
@@ -1418,8 +1422,16 @@
       "sha1": "e0392370117ec16a721f8d65728944398de77607"
     },
     {
+      "path": "mods/climbingclaws-1.21.1-1.3r.jar",
+      "sha1": "1cbb084c7c3569beee87664696c8ae1738fd23dd"
+    },
+    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+    },
+    {
+      "path": "mods/collective-1.21.1-8.88.jar",
+      "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a"
     },
     {
       "path": "mods/combat_roll-neoforge-2.0.6+1.21.1.jar",
@@ -1542,8 +1554,16 @@
       "sha1": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52"
     },
     {
+      "path": "mods/immersivelanterns-neoforge-1.0.6-1.21.1.jar",
+      "sha1": "5315b3323b83130123f69b1b3bfc777376e4961f"
+    },
+    {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
       "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885"
+    },
+    {
+      "path": "mods/ironfurnaces-neoforge-1.21.1-4.3.2.jar",
+      "sha1": "9a40f949ec9794cdef79bdabb61a12a918613194"
     },
     {
       "path": "mods/irons_lib-1.21.1-2.4.0.jar",
@@ -1658,6 +1678,10 @@
       "sha1": "b2533787ed4f43d2dda616b3770c616690f6f626"
     },
     {
+      "path": "mods/sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar",
+      "sha1": "02e9bc7ba28147cdf2d608ecf4f2c1eab34b4652"
+    },
+    {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
       "sha1": "63a84fe0e3bb78fdaa55a0b2e6d97b00c3765d79"
     },
@@ -1714,6 +1738,10 @@
       "sha1": "a20421c6932beff5b1790621ce147be365b6bdbb"
     },
     {
+      "path": "mods/txnilib-neoforge-1.0.24-1.21.1.jar",
+      "sha1": "17b1bbb96e922e683a1807a2e7bece603fdc491d"
+    },
+    {
       "path": "mods/village_bounties-1.3_1.21.1.jar",
       "sha1": "56184c5cec59438fbbcfe52d94814f94feb96564"
     },
@@ -1728,6 +1756,10 @@
     {
       "path": "mods/vivecraft-1.21.1-1.3.15-neoforge.jar",
       "sha1": "af9ef85e94841ff7584cea6dd3915fc3999d9490"
+    },
+    {
+      "path": "mods/vte-neoforge-1.21.1-1.4.2.jar",
+      "sha1": "c3def63ce33b39d3baeae41584ba56f876dc1fec"
     },
     {
       "path": "mods/waystones-neoforge-1.21.1-21.1.47.jar",

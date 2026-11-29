@@ -27,7 +27,7 @@ _version = 5
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 384
+				lodChunkRenderDistanceRadius = 1024
 				#
 				# This indicates how far apart drops in LOD quality are. 
 				# 
@@ -948,7 +948,7 @@ _version = 5
 	generationRequestRateLimit = 20
 	#
 	# Defines the distance allowed to generate around the player.
-	maxGenerationRequestDistance = 512
+	maxGenerationRequestDistance = 2048
 	#
 	# If true, clients will receive real-time LOD updates for chunks outside the client's render distance.
 	enableRealTimeUpdates = true
