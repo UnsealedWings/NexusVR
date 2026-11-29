@@ -1,5 +1,5 @@
 {
-  "version": "1.4.2",
+  "version": "1.5.0",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -998,6 +998,10 @@
       "sha1": "bc7d0ae4463b5454dc2474d9c6da02a2750f0fa8"
     },
     {
+      "path": "config/saros_ragdoll.json",
+      "sha1": "90df052297c2af48fa771ab874f7fa459764701b"
+    },
+    {
       "path": "config/simplyswords/compatibility.toml",
       "sha1": "5040fe9878b3effc19a554a449de633aed6dd0cf"
     },
@@ -1135,7 +1139,7 @@
     },
     {
       "path": "config/waystones-common.toml",
-      "sha1": "886d37bd1701c7658944019a2c654f2a219eeeb6"
+      "sha1": "356817035b7fb2a74d1ea07755a451f5fd93596b"
     },
     {
       "path": "config/xaero/lib/common.cfg",
@@ -1386,20 +1390,12 @@
       "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b"
     },
     {
-      "path": "mods/automaticdoors-1.21.1-5.1.jar",
-      "sha1": "f98f33876057d91f07a4c93ad076b3dedcac25ba"
-    },
-    {
       "path": "mods/balm-neoforge-1.21.1-21.0.67.jar",
       "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3"
     },
     {
       "path": "mods/bettercombat-neoforge-2.4.0+1.21.1.jar",
       "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
-    },
-    {
-      "path": "mods/born_in_chaos_Neoforge_1.21.1_1.7.6.jar",
-      "sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2"
     },
     {
       "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
@@ -1414,16 +1410,8 @@
       "sha1": "e0392370117ec16a721f8d65728944398de77607"
     },
     {
-      "path": "mods/climbingclaws-1.21.1-1.3r.jar",
-      "sha1": "1cbb084c7c3569beee87664696c8ae1738fd23dd"
-    },
-    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
-    },
-    {
-      "path": "mods/collective-1.21.1-8.88.jar",
-      "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a"
     },
     {
       "path": "mods/combat_roll-neoforge-2.0.6+1.21.1.jar",
