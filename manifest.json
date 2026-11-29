@@ -1,5 +1,5 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -946,12 +946,48 @@
       "sha1": "6aff9afed05022c305c8ef2a81a7bb8208144068"
     },
     {
+      "path": "config/paxi/resourcepacks/BetterVanillaBuildingRemakeBeta5.zip",
+      "sha1": "ac8b0cd53f55d2bbc95dd24cfe876e6bfe3feb5d"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FA+All_Extensions-v1.10.1.zip",
+      "sha1": "33c6cc4d621ba7f27e2d5c45269ac28f2287deae"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FA+Creepers-v2.2.zip",
+      "sha1": "c65e34ee299998d39bec9178f6793af1099733fa"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FA+Details-v2.4.zip",
+      "sha1": "b98a11e783b79851e6f3c72e4b1eaf9b401d7599"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FA+Emissive-v1.7.zip",
+      "sha1": "f7cf8c02f166611340d5f2a062a3ad2145365b21"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FA+Objects-v2.1.2.zip",
+      "sha1": "bea6b91e4234b7223010d7ac248123d0398e7aa2"
+    },
+    {
       "path": "config/paxi/resourcepacks/FA+Player-v1.1.zip",
       "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a"
     },
     {
+      "path": "config/paxi/resourcepacks/FA+Quivers-v2.3.zip",
+      "sha1": "2c32000d720ad835ee4d8ff9b4af130dbe736d74"
+    },
+    {
+      "path": "config/paxi/resourcepacks/FA+Spiders-v2.3.1.zip",
+      "sha1": "10d35fc5cc230c1496aff6e63d36994b97685cf3"
+    },
+    {
       "path": "config/paxi/resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "path": "config/paxi/resourcepacks/Optimized Bushy Leaves.zip",
+      "sha1": "5595b4f3d1b4376f9fcd2530305dc772adc5fc81"
     },
     {
       "path": "config/placebo.cfg",
@@ -1148,6 +1184,10 @@
     {
       "path": "mods/BOMD-NeoForge-1.21-1.3.3.jar",
       "sha1": "446ff63afb858ad49149d24b72541739de83d38d"
+    },
+    {
+      "path": "mods/BetterFoliageRenewed-NeoForge-1.21-6.0.jar",
+      "sha1": "0f2a13903ddf2e5dc469837272eec0fd1ccc4f7f"
     },
     {
       "path": "mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
@@ -1388,6 +1428,10 @@
     {
       "path": "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
       "sha1": "e0ba85038480d50a3816d5920014bfcccdbe7329"
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
+      "sha1": "0aecd2d043ac25299254623fafdd9129ab2ba9c2"
     },
     {
       "path": "mods/cratedelight-26.07.01-1.21-neoforge.jar",
@@ -1682,12 +1726,48 @@
       "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00"
     },
     {
+      "path": "resourcepacks/BetterVanillaBuildingRemakeBeta5.zip",
+      "sha1": "ac8b0cd53f55d2bbc95dd24cfe876e6bfe3feb5d"
+    },
+    {
+      "path": "resourcepacks/FA+All_Extensions-v1.10.1.zip",
+      "sha1": "33c6cc4d621ba7f27e2d5c45269ac28f2287deae"
+    },
+    {
+      "path": "resourcepacks/FA+Creepers-v2.2.zip",
+      "sha1": "c65e34ee299998d39bec9178f6793af1099733fa"
+    },
+    {
+      "path": "resourcepacks/FA+Details-v2.4.zip",
+      "sha1": "b98a11e783b79851e6f3c72e4b1eaf9b401d7599"
+    },
+    {
+      "path": "resourcepacks/FA+Emissive-v1.7.zip",
+      "sha1": "f7cf8c02f166611340d5f2a062a3ad2145365b21"
+    },
+    {
+      "path": "resourcepacks/FA+Objects-v2.1.2.zip",
+      "sha1": "bea6b91e4234b7223010d7ac248123d0398e7aa2"
+    },
+    {
       "path": "resourcepacks/FA+Player-v1.1.zip",
       "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a"
     },
     {
+      "path": "resourcepacks/FA+Quivers-v2.3.zip",
+      "sha1": "2c32000d720ad835ee4d8ff9b4af130dbe736d74"
+    },
+    {
+      "path": "resourcepacks/FA+Spiders-v2.3.1.zip",
+      "sha1": "10d35fc5cc230c1496aff6e63d36994b97685cf3"
+    },
+    {
       "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
+    },
+    {
+      "path": "resourcepacks/Optimized Bushy Leaves.zip",
+      "sha1": "5595b4f3d1b4376f9fcd2530305dc772adc5fc81"
     },
     {
       "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
