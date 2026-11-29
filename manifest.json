@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1578,6 +1578,10 @@
       "sha1": "353ca00ed118eb67cf11085abbbd699884722326"
     },
     {
+      "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "sha1": "97212e45c963730bbfc7c44780df99317814c21b"
+    },
+    {
       "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
       "sha1": "88cdded5b617e19b4d2676948b5550699de23578"
     },
@@ -1636,10 +1640,6 @@
     {
       "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07"
-    },
-    {
-      "path": "mods/radium-mc1.21.1-0.13.1+git.4994e83.jar",
-      "sha1": "9e4d01da859e98cfba4ee18604aaa7cb1211f67d"
     },
     {
       "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
