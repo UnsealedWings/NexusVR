@@ -1,5 +1,5 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1398,6 +1398,10 @@
       "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
     },
     {
+      "path": "mods/born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
+      "sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2"
+    },
+    {
       "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
       "sha1": "8c1786d2850bd15c3a2dd0f50fccfda09125faa5"
     },
@@ -1704,10 +1708,6 @@
     {
       "path": "mods/the_bumblezone-7.20.0+1.21.1-neoforge.jar",
       "sha1": "44dba5d07207b64be19f975f7ff90416bbe936b8"
-    },
-    {
-      "path": "mods/thefinalgoatman-1.21.1-1.0.jar",
-      "sha1": "3b87c2fc29fbad712c92da53fd3c854763ecb5b6"
     },
     {
       "path": "mods/trashslot-neoforge-1.21.1-21.1.11.jar",
