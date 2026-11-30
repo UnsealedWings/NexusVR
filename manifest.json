@@ -1,5 +1,5 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1082,6 +1082,10 @@
       "sha1": "b781c991ce810845a3b5145ea4f27744c9739914"
     },
     {
+      "path": "config/taczvr-bridge.properties",
+      "sha1": "63f910b5c300519ac35fb8c7f0f0bd95bde0c380"
+    },
+    {
       "path": "config/tectonic.json",
       "sha1": "a49cbe958d4c45c59783b426a5079ad83ed2a206"
     },
@@ -1707,7 +1711,7 @@
     },
     {
       "path": "mods/taczvr-bridge-1.0.0.jar",
-      "sha1": "c836ad15aeaa78a4e89caaa0fbbd6f02c04e4ba2"
+      "sha1": "6edd0fbe7746eb3ea8d388c6f76d94bae87ba46b"
     },
     {
       "path": "mods/tectonic-3.0.28-neoforge-21.1.jar",
