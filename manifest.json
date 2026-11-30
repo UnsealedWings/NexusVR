@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -875,7 +875,7 @@
     },
     {
       "path": "config/iris.properties",
-      "sha1": "53ab04a662ade7fdfe98b0e8e5a6ecc6e7321d04"
+      "sha1": "ad3cf817fbab4429f72f1709eccda0037d4a6a30"
     },
     {
       "path": "config/irons_spellbooks-server.toml",
@@ -1786,8 +1786,36 @@
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96"
     },
     {
+      "path": "shaderpacks/BSL_v10.1.8.zip",
+      "sha1": "e89818c8827d0131c102fb480c3c3446624db0df"
+    },
+    {
       "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
       "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
+      "sha1": "7a9a6b667b89d6b442837c5c367cd6cc8356b400"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996"
+    },
+    {
+      "path": "shaderpacks/Nostalgia_v5.1.zip",
+      "sha1": "c93900007773ce0314539461e26aa8faadf4aec9"
+    },
+    {
+      "path": "shaderpacks/SoftVoxelsLite_v2.0.zip",
+      "sha1": "6dd428dc08a23b8f61810357fded9fec5d309a8e"
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.9.zip",
+      "sha1": "7130b2ef691aa90f117231ba9ab01e7f6fca6fab"
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe"
     }
   ]
 }
