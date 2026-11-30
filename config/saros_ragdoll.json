@@ -1,7 +1,7 @@
 {
   "ReviveItem": "saros_ragdoll:firstaidkit",
   "ReviveItemDescription": "You need a first aid kit to revive the player",
-  "RequireReviveItem": true,
+  "RequireReviveItem": false,
   "ToggleRagdollGUI": true,
   "RequireOPForRevive": true,
   "DropItems": "DropWhenRespawn",

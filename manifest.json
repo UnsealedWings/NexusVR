@@ -1,5 +1,5 @@
 {
-  "version": "1.5.2",
+  "version": "1.6.0",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -999,7 +999,7 @@
     },
     {
       "path": "config/saros_ragdoll.json",
-      "sha1": "90df052297c2af48fa771ab874f7fa459764701b"
+      "sha1": "acd26fc027a0dbaa2b04bff162cca2752b073e6a"
     },
     {
       "path": "config/simplyswords/compatibility.toml",
@@ -1406,6 +1406,10 @@
       "sha1": "8c1786d2850bd15c3a2dd0f50fccfda09125faa5"
     },
     {
+      "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601"
+    },
+    {
       "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
       "sha1": "6f5395f58139802edfde7cb9170279f92f291971"
     },
@@ -1744,6 +1748,10 @@
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
       "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00"
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f"
     },
     {
       "path": "resourcepacks/BetterVanillaBuildingRemakeBeta5.zip",
