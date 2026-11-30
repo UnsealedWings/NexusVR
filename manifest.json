@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "files": [
     {
       "path": "config/Adorn.json5",
@@ -1134,6 +1134,10 @@
       "sha1": "920ba2a06d5646e6f3c7a01a77323224e6e6fa9b"
     },
     {
+      "path": "config/vivecraft-client-config.json",
+      "sha1": "ff02ea4329cab9b44b3308ae32481295b3a36e22"
+    },
+    {
       "path": "config/vivecraft-server-config.toml",
       "sha1": "b70c80d85db87be9d3427583bc59f238e1cc10a9"
     },
@@ -1752,6 +1756,10 @@
     {
       "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
       "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f"
+    },
+    {
+      "path": "options.txt",
+      "sha1": "36bd037125ac535c3a10deadfafee74f9784c2f4"
     },
     {
       "path": "resourcepacks/BetterVanillaBuildingRemakeBeta5.zip",
